@@ -1,0 +1,140 @@
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm 16mm;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+  color: #1f2933;
+  font-size: 11px;
+  line-height: 1.62;
+}
+
+h1 {
+  font-size: 22px;
+  color: #0f2f4a;
+  border-bottom: 2px solid #1f5d8f;
+  padding-bottom: 8px;
+  margin: 0 0 14px 0;
+}
+
+h2 {
+  font-size: 16px;
+  color: #153e63;
+  margin: 22px 0 10px;
+  border-left: 4px solid #2b7bb9;
+  padding-left: 8px;
+}
+
+h3 {
+  font-size: 13px;
+  color: #244761;
+  margin: 16px 0 8px;
+}
+
+p {
+  margin: 6px 0;
+  text-align: justify;
+}
+
+.citation {
+  color: #1f5d8f;
+  font-weight: 600;
+}
+
+.source-note {
+  color: #667085;
+  font-size: 9px;
+  line-height: 1.5;
+  margin: 0 0 8px 0;
+}
+
+.report-kicker {
+  display: inline-block;
+  color: #29435f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin: 0 0 4px;
+}
+
+.chart-block {
+  margin: 10px 0 14px;
+  padding: 0 0 8px;
+  border: 1px solid #cdd7e1;
+  border-radius: 8px;
+  background: #ffffff;
+  page-break-inside: avoid;
+}
+
+.chart-title {
+  margin: 0 0 6px;
+  padding: 7px 9px;
+  color: #ffffff;
+  background: #0d2946;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 4px 8px 0;
+}
+
+.chart-caption {
+  margin: 5px 9px 0;
+  color: #667085;
+  font-size: 8.5px;
+  line-height: 1.45;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px;
+  font-size: 9.5px;
+  page-break-inside: auto;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+th {
+  background: #e8f1f8;
+  color: #173b57;
+  font-weight: 700;
+}
+
+th, td {
+  border: 1px solid #cdd7e1;
+  padding: 5px 6px;
+  vertical-align: top;
+}
+
+blockquote {
+  border-left: 4px solid #6aa1cf;
+  background: #f4f8fb;
+  padding: 8px 12px;
+  margin: 10px 0;
+  color: #31475a;
+}
+
+code {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  background: #f2f4f7;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #cdd7e1;
+  margin: 16px 0;
+}

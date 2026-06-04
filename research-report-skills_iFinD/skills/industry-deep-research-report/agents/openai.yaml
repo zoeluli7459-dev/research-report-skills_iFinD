@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业深度研究报告"
+  short_description: "生成包含产业链拆解上市公司映射和图表的行业深度研报"
+  default_prompt: "Use $industry-deep-research-report to create a source-backed Chinese industry research report with value-chain analysis, listed-company mapping, charts, and HTML/PDF delivery."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "深度研报兼容入口"
+  short_description: "按个股或行业意图分流到对应深度研报Skill"
+  default_prompt: "Use $deep-research-report to decide whether a research request should use $equity-deep-research-report, $industry-deep-research-report, or $report-pdf-web."

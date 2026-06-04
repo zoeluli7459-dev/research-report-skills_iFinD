@@ -1,0 +1,59 @@
+{
+  "eyebrow": "SEMICONDUCTOR & AI INFRASTRUCTURE",
+  "company_name": "澜起科技",
+  "security_code": "688008.SH",
+  "market": "科创板",
+  "industry": "半导体",
+  "rating": "中性",
+  "rating_note": "高预期定价区",
+  "target_price": "220-270 元",
+  "current_price": "253.00 元",
+  "quote_date": "2026-05-29",
+  "disclosure_period": "2026Q1",
+  "report_date": "2026-05-31",
+  "metrics": [
+    {
+      "label": "A 股收盘价",
+      "value": "253.00 元",
+      "badge": "近一年 +224.6%",
+      "foot": "2026-05-29 收盘",
+      "icon": "price"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "120.90x",
+      "badge": "高预期区",
+      "foot": "PS（TTM）54.30x",
+      "tone": "red",
+      "icon": "valuation"
+    },
+    {
+      "label": "2026Q1 营业收入",
+      "value": "14.61 亿元",
+      "badge": "同比 +19.5%",
+      "foot": "归母净利润 8.47 亿元",
+      "icon": "chart"
+    },
+    {
+      "label": "最新披露期",
+      "value": "2026Q1",
+      "badge": "财务口径",
+      "foot": "2025A 已审计",
+      "icon": "calendar"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "产业位置稀缺",
+      "detail": "AI 服务器互连价值量持续提升"
+    },
+    {
+      "title": "平台扩张已验证",
+      "detail": "新品进入收入验证期"
+    },
+    {
+      "title": "估值需要单独审视",
+      "detail": "高预期定价降低执行误差容忍度"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "个股深度研报"
+  short_description: "基于同花顺iFind数据和公开资料生成上市公司深度研报"
+  default_prompt: "Use $equity-deep-research-report to create a source-backed Chinese equity deep research report with iFind data, valuation, risks, catalysts, and HTML/PDF delivery."
